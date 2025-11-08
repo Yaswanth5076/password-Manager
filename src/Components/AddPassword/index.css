@@ -1,0 +1,193 @@
+/* 🔹 Main App Container */
+.add-password-container {
+  background-color: #9ba9eb;
+  height: 100vh;
+  font-family: 'Roboto', sans-serif;
+  padding-right: 15px;
+  padding-left: 15px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🔹 App Logo */
+.app-logo {
+  width: 180px;
+  margin-bottom: 25px;
+}
+
+/* 🔹 Add Password Card */
+.add-password-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #5763a5;
+  border-radius: 12px;
+  padding: 25px 35px;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 Form Section */
+.form-section {
+  flex: 1;
+  max-width: 400px;
+}
+
+.form-title {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #f8fafc;
+  font-size: 14px;
+}
+
+.add-btn {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  border-radius: 6;
+  height: 30px;
+}
+.image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.illustration {
+  width: 260px;
+  max-width: 100%;
+}
+/* 🔹 Passwords Display Section */
+.passwords-display {
+  background-color: #5763a5;
+  border-radius: 12px;
+  padding: 25px 35px;
+  margin-top: 25px;
+  width: 100%;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.passwords-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.your-passwords-heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.count {
+  background-color: #0b69ff;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-left: 6px;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #f8fafc;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.search-icon {
+  width: 20px;
+  margin-right: 8px;
+}
+.search-input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-size: 14px;
+  width: 180px;
+}
+
+/* 🔹 Show Passwords Checkbox */
+.show-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  color: #ffffff;
+  font-size: 14px;
+}
+.show-checkbox input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #0b69ff;
+}
+
+/* 🔹 No Passwords Section */
+.no-passwords {
+  text-align: center;
+  margin-top: 30px;
+}
+.no-passwords-img {
+  width: 250px;
+  margin-bottom: 10px;
+}
+.passwords-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+/* 🔹 Responsive Design */
+@media screen and (max-width: 768px) {
+  .add-password-card {
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+  }
+
+  .illustration {
+    width: 200px;
+  }
+
+  .passwords-display {
+    padding: 20px;
+  }
+
+  .search-input {
+    width: 120px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .app-logo {
+    width: 150px;
+  }
+
+  .form-title {
+    font-size: 18px;
+  }
+
+  .your-passwords-heading {
+    font-size: 18px;
+  }
+
+  .illustration {
+    width: 160px;
+  }
+}

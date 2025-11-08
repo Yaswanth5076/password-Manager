@@ -1,0 +1,113 @@
+.password-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #454f84;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+/* Avatar Circle */
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #3b4380;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-text {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Details Section */
+.details {
+  flex: 1;
+  margin-left: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.website-text {
+  font-weight: 700;
+  font-size: 15px;
+  margin: 0;
+  word-break: break-word;
+}
+
+.username-text {
+  font-size: 13px;
+  margin: 4px 0 0 0;
+  opacity: 0.9;
+  word-break: break-word;
+}
+
+/* Password Section */
+.password-column {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.password-text {
+  font-size: 14px;
+  color: #f1f5f9;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 5px 10px;
+  border-radius: 6px;
+  word-break: break-all;
+}
+
+/* Stars image when hidden */
+.stars-image {
+  width: 100px;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.delete-logo {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive (for mobile screens) */
+@media screen and (max-width: 600px) {
+  .password-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .details {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .password-column {
+    margin: 10px 0;
+  }
+
+  .stars-image {
+    width: 80px;
+  }
+}
